@@ -1,0 +1,42 @@
+/* card  */
+.card {
+    width: 100%;  /* take available space */
+    max-width: 280px;  /* if you want to limit the width */
+    background-color: #1e1e2e;
+    color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 5px 5px 5px hsla(0, 0%, 0%, 0.3);
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* card image */
+.movie-img {
+    width: 100%;
+    aspect-ratio: 0.7;  /* image ratio */
+    object-fit: cover;
+    display: block;  /* removes the unwanted inline gap below the image */
+}
+
+/* card info */
+.movie-info {
+    padding: 12px;
+}
+
+.movie-title {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+.movie-rating {
+    margin: 10px 0px 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}

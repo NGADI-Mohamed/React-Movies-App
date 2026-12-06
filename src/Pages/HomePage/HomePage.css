@@ -1,0 +1,76 @@
+.home-page {
+    padding: 10px; /* page padding */
+}
+/* --------------- page header ------------------- */
+.header {
+    background-color: #1e1e2e;
+    padding: 15px;
+    margin: 0px 0 20px;  /* top left/right bottom */
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 15px;
+}
+.header h2 {
+    margin: 0;
+}
+
+/* pages navigation */
+.page-nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.page-nav h3 {
+    margin: 0;
+}
+
+.page-nav button {
+    padding: 10px;
+    background: none;
+    border: none;
+    color: white;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.page-nav button:hover {
+    background: hsl(240, 21%, 25%);
+}
+
+/* -------- error / loading messages ------------- */
+.message {
+    text-align: center;
+    font-size: 18px;
+    margin: 50px 0; 
+}
+
+/* ------------ movies grid ----------------- */
+.movies-grid {
+    display: grid;  /* make the cards in grid */
+    grid-template-columns: repeat(5, 1fr);
+    justify-items: center;
+    gap: 25px 20px;  /* vertically  horizontally */
+}
+
+/* display 3 columns if the width <= 1000 */
+@media(max-width: 1000px){
+    .movies-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* display 2 columns if the width <= 700 */
+@media(max-width: 700px){
+    .movies-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* hide the text "page" from the header in small screens */
+@media(max-width: 450px){
+    .page-nav h3 span {
+        display: none;
+    }
+}
