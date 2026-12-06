@@ -5,7 +5,7 @@ import MovieDetails from "./Pages/MovieDetails/MovieDetails";
 export default function App(){
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/React-Movies-App">
       <Routes>
         <Route path="/" element={<HomePage/>} />
         <Route path="/movie/:page/:id" element={<MovieDetails/>} />
