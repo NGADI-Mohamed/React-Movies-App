@@ -2,6 +2,10 @@
 
 A Movies application built with React and Vite.
 
+## 🌐 Live Demo
+
+🚀 [View Live Website](https://NGADI-Mohamed.github.io/React-Movies-App/)
+
 ## 📸 Screenshots
 
 ### Home Page
@@ -10,17 +14,17 @@ A Movies application built with React and Vite.
 
 ### Home Page Mobile
 
-![Home Page](./public/screenshots/home_mobile.png)
+![Home Page Mobile](./public/screenshots/home_mobile.png)
 
 ### Movie Details
 
-![Login Page](./public/screenshots/movie_details.png)
+![Movie Details](./public/screenshots/movie_details.png)
 
 ### Movie Details Mobile
 
-![Login Page](./public/screenshots/movie_details_mobile_1.png)
+![Movie Details Mobile](./public/screenshots/movie_details_mobile_1.png)
 
-![Login Page](./public/screenshots/movie_details_mobile_2.png)
+![Movie Details Mobile 2](./public/screenshots/movie_details_mobile_2.png)
 
 ## 🛠️ Technologies Used
 
@@ -29,10 +33,6 @@ A Movies application built with React and Vite.
 - 🌐 HTML5
 - 🎨 CSS3
 - ⚡ Vite
-
-## 🌐 Live Demo
-
-🚀 [View Live Website](https://NGADI-Mohamed.github.io/React-Movies-App/)
 
 ## 👨‍💻 Author
 
