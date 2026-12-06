@@ -73,4 +73,7 @@
     .page-nav h3 span {
         display: none;
     }
+    .header h2 {
+        font-size: 20px;
+    }
 }
